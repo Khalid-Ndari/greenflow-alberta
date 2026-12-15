@@ -26,9 +26,10 @@ Alberta's oil batteries report how much gas they vent and flare every month, but
 | Operators reporting (Apr–Sep 2026) | **364** |
 | Eligible operators scored | **315** (86.5%) |
 | Operators flagged for review (Priority + Review tiers) | **88** |
-| Methane-weighted volume change, 2020 → 2025 | **−34.0%** (140.9M → 93.0M m³) |
-| Methane intensity (MAGDI), 2020 → 2025 | **174 → 98** |
+| Methane-weighted volume (MAV, m³), 2020 → 2025 | **140.9M → 93.0M m³** (−34.0%) |
+| Methane intensity (MAGDI, m³ MAV per 1,000 BOE), 2020 → 2025 | **174 → 98** |
 | Venting share of gas disposal, 2020 → 2025 | **24% → 10%** |
+| Flaring share of gas disposal, 2020 → 2025 | **76% → 90%** |
 
 ## Dashboard pages
 
