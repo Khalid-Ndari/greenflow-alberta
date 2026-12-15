@@ -1,0 +1,11 @@
+# Raw source data
+data/*.csv
+data/*.xlsx
+data/*.zip
+# Credentials and local settings
+*.env
+*.publishsettings
+local.settings.json
+# OS files
+.DS_Store
+Thumbs.db
