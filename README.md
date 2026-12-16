@@ -2,7 +2,7 @@
 
 **An early-warning Power BI dashboard that ranks Alberta oil & bitumen operators for methane review, built on public AER ST60 data with Azure Data Factory, Azure SQL and Power BI.**
 
-![Early Warning page](images/early-warning.png)
+![GreenFlow Alberta dashboard demo](images/GreenFlow_Alberta_dashboard_demo.gif)
 
 > Academic capstone project — SAIT Business Intelligence Data Analysis & Reporting, 2026.
 > Uses public AER ST60 data. **Not affiliated with or endorsed by the Alberta Energy Regulator (AER).**
@@ -35,6 +35,8 @@ Alberta's oil batteries report how much gas they vent and flare every month, but
 
 ### 1. Early Warning
 Six-month window (Apr–Sep 2026). KPI strip, an **Operator Review Matrix** (intensity vs. 3-month trend, bubble size = volume, colour = tier) split into four quadrants, and a **battery location map** coloured by tier. Filters: trend threshold, flare efficiency, tier, AER field centre.
+
+![Early Warning page](images/early-warning.png)
 
 ### 2. Historical Performance
 Complete years 2020–2025. Annual methane-weighted volume split by venting vs. flaring, MAGDI trend, a **decomposition tree** (field centre → operator → battery), and a **recent vs. historical** classification (new concern, persistent concern, routine monitoring, historical context).
