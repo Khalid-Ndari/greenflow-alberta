@@ -36,17 +36,17 @@ Alberta's oil batteries report how much gas they vent and flare every month, but
 ### 1. Early Warning
 Six-month window (Apr–Sep 2026). KPI strip, an **Operator Review Matrix** (intensity vs. 3-month trend, bubble size = volume, colour = tier) split into four quadrants, and a **battery location map** coloured by tier. Filters: trend threshold, flare efficiency, tier, AER field centre.
 
-![Early Warning page](images/early-warning.png)
+![Early Warning page](images/early-warning-demo.gif)
 
 ### 2. Historical Performance
 Complete years 2020–2025. Annual methane-weighted volume split by venting vs. flaring, MAGDI trend, a **decomposition tree** (field centre → operator → battery), and a **recent vs. historical** classification (new concern, persistent concern, routine monitoring, historical context).
 
-![Historical page](images/historical.png)
+![Historical page](images/historical-demo.gif)
 
 ### 3. Data Quality & Methodology
 Reporting coverage by year, excluded operators and why, **sensitivity tests** for flare efficiency (98% vs. 91%) and the rising-trend threshold (5%–20%), and the full methodology and limits.
 
-![Data Quality page](images/data-quality.png)
+![Data Quality page](images/data-quality-demo.gif)
 
 ## Methodology
 
